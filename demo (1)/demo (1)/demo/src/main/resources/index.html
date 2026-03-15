@@ -1,0 +1,99 @@
+<html>
+   <head>
+      <title>tessting</title>
+      <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+      <script src="scripts.js"></script>
+   </head>
+<script>
+   $(document).ready(function () {
+   userList();
+   });
+</script>  
+  <body>
+      <div class="row">
+         <div class="col-sm-6">
+            <table id="userTable"
+               class="table table-bordered
+               table-condensed table-striped">
+               <thead>
+                  <tr>
+                     <th>Firstname</th>
+                     <th>LastName</th>
+                      <th>Kaboom</th>
+                  </tr>
+               </thead>
+            </table>
+         </div>
+      </div>
+      <div class="row">
+         <div class="col-sm-6">
+            <div class="panel panel-primary">
+               <div class="panel-heading">
+                  User Information
+               </div>
+               <div class="panel-body">
+               </div>
+               <div class="panel-footer">
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="form-group">
+         <label for="firstname">Firstname</label>
+         <input type="text" id="firstname" class="form-control"/>
+      </div>
+      <div class="form-group">
+         <label for="lastname">Lastname</label>
+         <input type="text" id="lastname" class="form-control"/>
+      </div>
+
+
+
+      <div class="row mt-4">
+          <div class="col-sm-6">
+              <div class="card">
+                  <div class="card-body">
+
+
+                              <button type="button"
+                                      id="deleteAllButton"
+                                      class="btn btn-primary"
+                                      onclick="deleteAllClick();">
+                                  Delete
+                              </button>
+
+
+
+
+                              <button type="button"
+                                      id="updateButton"
+                                      class="btn btn-primary"
+                                      onclick="updateClick();">
+                                  Add
+                              </button>
+
+
+                      <button type="button"
+                              class="btn btn-primary"
+                              onclick="updateAllLastNames();">
+                          Update All Last Names
+                      </button>
+                      <button type="button"
+                              class="btn btn-primary"
+                              onclick="updateAllFirstNames();">
+                          Update All First Names
+                      </button>
+                      <button type="button"
+                              class="btn btn-primary"
+                              onclick="deleteEvenIdUsers();">
+                          Delete Users with Even ID
+                      </button>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+
+   </body>
+</html>
